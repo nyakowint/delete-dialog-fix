@@ -1,0 +1,17 @@
+{
+  "name": "cat.nyako.delete-dialog-fix",
+  "version": "1.0.0",
+  "displayName": "nkcat // Delete Dialog Fix",
+  "description": "Stops the Project window from scanning every material in the project before showing the delete prompt for non-material assets.",
+  "unity": "2022.3",
+  "author": {
+    "name": "nyako"
+  },
+  "license": "MIT",
+  "documentationUrl": "https://github.com/nyakowint/delete-dialog-fix",
+  "changelogUrl": "https://github.com/nyakowint/delete-dialog-fix/releases",
+  "keywords": ["delete", "project window", "material", "editor"],
+  "vpmDependencies": {
+    "com.vrchat.base": ">=3.7.0 <4.0.0"
+  }
+}
