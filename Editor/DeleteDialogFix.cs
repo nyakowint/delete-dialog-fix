@@ -1,3 +1,8 @@
+using System;
+using HarmonyLib;
+using UnityEditor;
+using UnityEngine;
+
 namespace Nyako.DeleteDialogFix
 {
     [InitializeOnLoad]
