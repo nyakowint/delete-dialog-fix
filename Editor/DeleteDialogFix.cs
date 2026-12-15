@@ -1,13 +1,5 @@
-using System;
-using HarmonyLib;
-using UnityEditor;
-using UnityEngine;
-
 namespace Nyako.DeleteDialogFix
 {
-    // ProjectWindowUtil.DeleteAssets runs `containsMaterial &= AnyTargetMaterialHasChildren(paths)`, and `&=` never
-    // short-circuits, so every delete prompt reads every .mat in the project. Fixed upstream in 2022.3.63f1 and 6000.1,
-    // never backported to 6000.0. This prefix applies the same guard.
     [InitializeOnLoad]
     internal static class DeleteDialogFix
     {
@@ -26,7 +18,7 @@ namespace Nyako.DeleteDialogFix
             catch (Exception ex)
             {
                 harmony.UnpatchAll(HarmonyId);
-                Debug.LogWarning("Delete Dialog Fix unavailable: " + ex.Message);
+                Debug.LogWarning("[nkcat] Delete fix unavailable: " + ex.Message);
             }
         }
 
