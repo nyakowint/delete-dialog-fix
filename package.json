@@ -1,6 +1,6 @@
 {
   "name": "cat.nyako.delete-dialog-fix",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "displayName": "nkcat // Non-material Delete Fix",
   "description": "Patches the Editor to stop checking EVERY MATERIAL when deleting something that isnt a material. Unity moment indeed :p",
   "unity": "2022.3",
