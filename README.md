@@ -1,4 +1,4 @@
-### Delete Dialog Fix
+### Non-material Delete Fix
 
 Patches the Editor to stop checking EVERY MATERIAL when deleting a non-material. Unity moment indeed :p
 
